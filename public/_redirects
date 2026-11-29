@@ -17,7 +17,5 @@
 /services-detail/        /electrical-services   301
 /electrics               /electrical-services   301
 /electrics/              /electrical-services   301
-/privacy-policy          /                      301
-/privacy-policy/         /                      301
-/privacy-policy-2        /                      301
-/privacy-policy-2/       /                      301
+/privacy-policy-2      /privacy-policy        301
+/privacy-policy-2/      /privacy-policy        301

@@ -1,0 +1,93 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Privacy Policy | London BS Ltd';
+const description = 'How London BS Ltd collects, uses and protects your personal data when you contact us or use our website.';
+const email = 'londonbsltd@yahoo.com';
+const updated = '29 November 2026';
+
+const site = Astro.site?.toString().replace(/\/$/, '') ?? '';
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${site}/` },
+    { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": `${site}/privacy-policy` },
+  ],
+};
+---
+
+<Layout title={title} description={description} schema={schema}>
+
+<section class="support-hero"><div class="container">
+  <nav class="page-hero__breadcrumb"><a href="/">Home</a><span>›</span><span aria-current="page">Privacy Policy</span></nav>
+  <p class="page-hero__label">Legal</p>
+  <h1 class="page-hero__title">Privacy Policy</h1>
+  <p class="page-hero__body">How we collect, use and look after your personal data. Last updated {updated}.</p>
+</div></section>
+
+<section class="section"><div class="container"><div class="support-content">
+
+<h2>Who we are</h2>
+<p>This website is run by London BS Ltd, a company registered in England and Wales, of 10 Meadway, Dunstable, LU6 3JU. We are the data controller for the personal data described in this policy.</p>
+<p>If you have any questions about this policy or your data, contact us at <a href={`mailto:${email}`} class="inline-link">{email}</a>, by phone on <a href="tel:07427670610" class="inline-link">07427 670610</a>, or by post at the address above.</p>
+
+<h2>What personal data we collect</h2>
+<p><strong>When you phone, text, WhatsApp or email us</strong>, we receive your phone number or email address and anything you choose to tell us, such as your name, address or postcode, and details of the work you need.</p>
+<p><strong>When we carry out work for you</strong>, we keep the details needed to do the job, issue certificates and invoice you. This usually includes your name, contact details, the property address and records of the work done, such as EICR reports and electrical installation certificates.</p>
+<p>We do not ask for, and do not want, any special category data such as health information.</p>
+
+<h2>How we use your data and why</h2>
+<ul>
+  <li><strong>To reply to your enquiry and give you a quote.</strong> This is necessary to take steps at your request before entering into a contract.</li>
+  <li><strong>To carry out the work, issue certificates and invoice you.</strong> This is necessary to perform our contract with you.</li>
+  <li><strong>To meet our legal obligations</strong>, for example keeping accounting records for HMRC and notifying certain electrical work to Building Control through our NICEIC registration.</li>
+  <li><strong>To keep records of work carried out</strong>, so we can deal with warranty questions, follow-up visits or any dispute. This is in our legitimate interests.</li>
+</ul>
+<p>We do not sell your data, use it for marketing lists or share it with anyone for their own marketing.</p>
+
+<h2>Who we share it with</h2>
+<p>We only share your data where needed to run our business:</p>
+<ul>
+  <li><strong>Our email and messaging providers</strong>, including WhatsApp if you message us there, which store the messages we send and receive.</li>
+  <li><strong>Cloudflare</strong>, which hosts this website and processes technical data such as IP addresses to deliver pages and protect the site from abuse.</li>
+  <li><strong>NICEIC and your local Building Control body</strong>, when notifiable electrical work must be registered. This includes the property address and details of the work.</li>
+  <li><strong>Our accountant and HMRC</strong>, for invoicing and tax records.</li>
+</ul>
+<p>Some of these providers may process data outside the UK. Where that happens, the transfer is covered by the safeguards required by UK data protection law.</p>
+
+<h2>How long we keep it</h2>
+<ul>
+  <li><strong>Enquiries that do not lead to work:</strong> up to 12 months, then deleted.</li>
+  <li><strong>Customer and job records, certificates and invoices:</strong> 6 years after the work is completed, to meet tax and legal requirements. Electrical certificates may be kept longer, as they relate to the safety of the property.</li>
+</ul>
+
+<h2>Cookies and tracking</h2>
+<p>This website does not use cookies, analytics or advertising trackers.</p>
+<p>A small number of third-party services are involved when you visit:</p>
+<ul>
+  <li><strong>Google Fonts</strong> provides the fonts on this site. Your browser requests them from Google, which receives your IP address as part of that request.</li>
+  <li><strong>TikTok videos</strong> on our homepage only load when you click to play one. TikTok may then set its own cookies under its own privacy policy.</li>
+  <li><strong>Links to WhatsApp, Google reviews and other sites</strong> take you to those services, which have their own privacy policies.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>Under UK data protection law you have the right to:</p>
+<ul>
+  <li>ask for a copy of the personal data we hold about you</li>
+  <li>ask us to correct data that is wrong or incomplete</li>
+  <li>ask us to delete your data, where we do not need to keep it for legal reasons</li>
+  <li>object to or ask us to restrict how we use your data</li>
+  <li>ask for your data in a portable format</li>
+</ul>
+<p>To use any of these rights, contact us at <a href={`mailto:${email}`} class="inline-link">{email}</a>. We will respond within one month.</p>
+
+<h2>Complaints</h2>
+<p>If you are unhappy with how we have handled your data, please contact us first so we can try to put it right. You also have the right to complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk/make-a-complaint/" class="inline-link" rel="noopener">ico.org.uk</a> or on 0303 123 1113.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy from time to time. The date at the top of the page shows when it was last changed.</p>
+
+</div></div></section>
+
+</Layout>
