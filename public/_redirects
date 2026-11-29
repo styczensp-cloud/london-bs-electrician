@@ -1,3 +1,23 @@
 /consumer-unit-changes   /consumer-unit-upgrades          301
 /air-conditioning        /air-conditioning-installation   301
 /electrician-dunstable   /                                301
+
+# Old WordPress pages (from the old site's wp-sitemap.xml) -> closest new page
+/about                   /                      301
+/about/                  /                      301
+/our-team                /                      301
+/our-team/               /                      301
+/testimonials            /                      301
+/testimonials/           /                      301
+/blog                    /                      301
+/blog/                   /                      301
+/services                /electrical-services   301
+/services/               /electrical-services   301
+/services-detail         /electrical-services   301
+/services-detail/        /electrical-services   301
+/electrics               /electrical-services   301
+/electrics/              /electrical-services   301
+/privacy-policy          /                      301
+/privacy-policy/         /                      301
+/privacy-policy-2        /                      301
+/privacy-policy-2/       /                      301
